@@ -1,0 +1,11 @@
+Shema:
+- Rule
+  - id
+  - name
+  - start_date
+  - time
+  - repeat_date
+- Schedule
+  - id
+  - 
+- 
