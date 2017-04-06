@@ -1,1 +1,1 @@
-Database schema
+* Database schema
