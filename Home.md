@@ -1,3 +1,3 @@
-### ### ### ### Houseplant wiki!
+### Houseplant wiki!
 
 
