@@ -1,3 +1,0 @@
-### Houseplant wiki!
-
-
